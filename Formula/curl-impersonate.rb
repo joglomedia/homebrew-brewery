@@ -7,23 +7,23 @@ class CurlImpersonate < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/lexiforest/curl-impersonate/releases/download/v2.3.2/curl-impersonate-v2.3.2.arm64-macos.tar.gz"
-      sha256 "638ed43cc93cb5da91f794ff23fce1735fec3dc5c09ee87cc499d802c25d2d35"
+      url "https://github.com/lexiforest/curl-impersonate/releases/download/v2.4.2/curl-impersonate-v2.4.2.arm64-macos.tar.gz"
+      sha256 "9ee558d645486781105c97195bb261540339f40b2275fdb416b29718f537f6ee"
     end
     on_intel do
-      url "https://github.com/lexiforest/curl-impersonate/releases/download/v2.3.2/curl-impersonate-v2.3.2.x86_64-macos.tar.gz"
-      sha256 "4e9fe855a34d011de88bf216c196f6957624526678b99b4f2135acc9ffa8c156"
+      url "https://github.com/lexiforest/curl-impersonate/releases/download/v2.4.2/curl-impersonate-v2.4.2.x86_64-macos.tar.gz"
+      sha256 "02d96d9a5ffd6f0a62431a9a69add5183a640eb90405064f8eb85f9f534cb5c0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/lexiforest/curl-impersonate/releases/download/v2.3.2/curl-impersonate-v2.3.2.aarch64-linux-gnu.tar.gz"
-      sha256 "35a351db883f5ce82945bd8280c727b08e27aa48594d4eb9e091d8c80e936d52"
+      url "https://github.com/lexiforest/curl-impersonate/releases/download/v2.4.2/curl-impersonate-v2.4.2.aarch64-linux-gnu.tar.gz"
+      sha256 "edcb1cb8d218a7ed64bd23d6b769e6a1102d4bc8c15d6afac5b946261e0a339c"
     end
     on_intel do
-      url "https://github.com/lexiforest/curl-impersonate/releases/download/v2.3.2/curl-impersonate-v2.3.2.x86_64-linux-gnu.tar.gz"
-      sha256 "bc9bd2522fe1850dd54c0fff189c8dd606df3f222ab2a905f2dd255123c3f495"
+      url "https://github.com/lexiforest/curl-impersonate/releases/download/v2.4.2/curl-impersonate-v2.4.2.x86_64-linux-gnu.tar.gz"
+      sha256 "e188d0f777afe0f084371d51363fc5afa75d4131855b4cd465ff2ac5712829c3"
     end
   end
 

@@ -28,11 +28,11 @@ brew install joglomedia/brewery/curl-impersonate
 
 ```bash
 # Using pre-configured browser wrapper scripts
-curl_chrome145 https://tls.peet.ws/api/all
-curl_safari180 https://tls.peet.ws/api/all
+curl_chrome154 https://tls.peet.ws/api/all
+curl_firefox160 https://tls.peet.ws/api/all
 
 # Using the main binary directly
-curl-impersonate --impersonate chrome145 https://tls.peet.ws/api/all
+curl-impersonate --impersonate chrome154 https://tls.peet.ws/api/all
 ```
 
 ---

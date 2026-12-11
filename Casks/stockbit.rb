@@ -1,6 +1,6 @@
 cask "stockbit" do
-  version "2.8.1"
-  sha256 "b28479c2df8ec28203d4348b7f2a3f29a545ce5c88dd6b3bcc8df10010bcc4db"
+  version "2.12.0"
+  sha256 "0a5d91060dace82ad8ebaa6979130d70daa355cd13f888cbe449d74382ae4cb1"
 
   url "https://sda-release-v2.stockbit.com/release/#{version}/macos/Stockbit.dmg",
       user_agent: :fake
@@ -9,8 +9,9 @@ cask "stockbit" do
   homepage "https://stockbit.com/"
 
   livecheck do
-    url :url
-    strategy :extract_plist
+    url "https://sda-updater.stockbit.com/macos?format=bundle", user_agent: :browser
+    regex(%r{/release/(\d+(?:\.\d+)+)/macos/Stockbit\.dmg}i)
+    strategy :header_match
   end
 
   auto_updates true

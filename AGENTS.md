@@ -71,9 +71,9 @@ https://sda-release-v2.stockbit.com/release/<version>/macos/Stockbit.dmg
 Keep the Indonesian description concise, under 80 characters, without repeating
 the cask name at the start or adding a final period.
 
-The current `livecheck` extracts a plist from the version-pinned download URL. It
-can inspect that artifact's version but does not independently discover a newer
-release. Do not use it as proof that the pinned version is the latest.
+The cask's `livecheck` reads the version from the DMG redirect returned by
+`https://sda-updater.stockbit.com/macos?format=bundle`. Confirm that version
+against the downloaded app's plist before updating the cask.
 
 ## curl-impersonate formula
 
